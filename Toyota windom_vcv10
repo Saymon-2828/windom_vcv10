@@ -1,0 +1,235 @@
+{
+  "Author": "Saymon",
+  "Body Style": "Sedan",
+  "Brand": "Toyota",
+  "Country": "Japan",
+  "Derby Class": "Hardtop Sedan",
+  "Description": "Toyota Windom VCV10 (1992) — 3.0 V6 FWD Test Chassis
+
+A work-in-progress BeamNG.drive mod based on the 1992 Toyota Windom VCV10. Powered by a 3.0-liter 3VZ-FE V6 producing around 200 hp and 275 Nm, mated to a 4-speed A540E automatic transmission and front-wheel drive. Wheelbase: 2620 mm. Weight: approx. 1540 kg. This is an early test chassis with placeholder visuals — physics, engine, and gearbox are being tested first; the proper VCV10 body mesh will be added later.",
+  "Name": " Windom (vcv 10)",
+  "Slogan": "A Higher Standard of Drive.",
+  "Type": "Car",
+"InsuranceClass": "dailyDriver",
+  "Region": "northAmerica",
+  "defaultPaintName1": "Oyster Pearl",
+  "default_pc": "grande_2.5_late_A",
+  "paints":{
+    "Super White":{
+      "baseColor":[
+        1,
+        1,
+        1,
+        1.2
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.029,
+      "metallic":0.9,
+      "roughness":0.6
+    },
+    "Black Diamond":{
+      "baseColor":[
+        0,
+        0,
+        0,
+        1.2
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.06,
+      "metallic":0.9,
+      "roughness":0.6
+    },
+    "Atlantis Blue Mica":{
+      "baseColor":[
+        0,
+        0.08567307692,
+        0.198,
+        1.28
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.021,
+      "metallic":0.742,
+      "roughness":0.43
+    },
+    "Vintage Red Pearl":{
+      "baseColor":[
+        0.284,
+        0,
+        0,
+        1.2
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0,
+      "metallic":0.945,
+      "roughness":0.837
+    },
+    "Millenium Silver Metallic":{
+      "baseColor":[
+        0.518,
+        0.518,
+        0.518,
+        1.2
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.06,
+      "metallic":0.9,
+      "roughness":0.6
+    },
+    "Alpine Silver Metallic":{
+      "baseColor":[
+        0.65,
+        0.65,
+        0.65,
+        1.2
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.06,
+      "metallic":0.9,
+      "roughness":0.6
+    },
+    "Diamond White Pearl":{
+      "baseColor":[
+        1,
+        1,
+        1,
+        2
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0,
+      "metallic":0.69,
+      "roughness":0.6
+    },
+    "Black Cherry Pearl":{
+      "baseColor":[
+        0.291,
+        0.082,
+        0.107,
+        1.2
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.03,
+      "metallic":0.87,
+      "roughness":0.51
+    },
+    "Golden Pearl":{
+      "baseColor":[
+        0.763,
+        0.717,
+        0.605,
+        1.2
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.03,
+      "metallic":0.87,
+      "roughness":0.51
+    },
+    "Ebony Teal Pearl":{
+      "baseColor":[
+        0.066,
+        0.097,
+        0.078,
+        1.28
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.06,
+      "metallic":1,
+      "roughness":0.43
+    },
+    "Blue Onyx Pearl":{
+      "baseColor":[
+        0.046,
+        0.073,
+        0.137,
+        1.2
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.08,
+      "metallic":0.9,
+      "roughness":0.6
+    },
+    "Renaissance Red":{
+      "baseColor":[
+        0.468,
+        0.006,
+        0.006,
+        1.2
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.03,
+      "metallic":0.87,
+      "roughness":0.51
+    },
+    "Oyster Pearl":{
+      "baseColor":[
+        0.71,
+        0.694,
+        0.655,
+        1.2
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.03,
+      "metallic":0.87,
+      "roughness":0.51
+    },
+    "White Gold Crystal":{
+      "baseColor":[
+        0.905,
+        0.879,
+        0.794,
+        1.2
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.03,
+      "metallic":0.87,
+      "roughness":0.51
+    },
+    "Graphite Gray Pearl":{
+      "baseColor":[
+        0.232,
+        0.232,
+        0.232,
+        1.2
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.06,
+      "metallic":0.889,
+      "roughness":0.502
+    },
+    "Light Blue Pearl Metallic":{
+      "baseColor":[
+        0.523,
+        0.63,
+        0.642,
+        1.28
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.021,
+      "metallic":0.742,
+      "roughness":0.43
+    },
+    "Twilight Amethyst":{
+      "baseColor":[
+        0.215,
+        0.098,
+        0.157,
+        1.28
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.02,
+      "metallic":1,
+      "roughness":0.474
+    },
+    "Silver Mica Metallic":{
+      "baseColor":[
+        0.518,
+        0.518,
+        0.518,
+        1.2
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0.06,
+      "metallic":0.844,
+      "roughness":0.482
+    }
+  }
+}
